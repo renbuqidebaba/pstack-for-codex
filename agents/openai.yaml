@@ -1,0 +1,4 @@
+interface:
+  display_name: pstack for Codex
+  short_description: Bounded engineering workflows with root-cause and verification
+  default_prompt: Apply the pstack engineering workflow to this task, adapting Cursor-only steps to Codex.
